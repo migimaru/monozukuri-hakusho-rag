@@ -1,0 +1,11 @@
+# 2026-11-20 時点で動作を確認した版（Python 3.12）
+# PDFの読み取りと画像（ingest/）
+pdfplumber==0.11.9
+pypdfium2==5.15.2
+# 検索（rag/）
+numpy==2.4.4
+requests==2.32.4
+sudachipy==0.7.0
+sudachidict_core==20261015
+# 画面（app/）
+streamlit==1.67.0

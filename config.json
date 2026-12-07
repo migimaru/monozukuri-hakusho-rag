@@ -1,0 +1,33 @@
+{
+  "llm": "strata",
+  "llm_profiles": {
+    "strata": {
+      "label": "Strata（Qwen3.8-Flash-Next Q2_0、考える過程あり）",
+      "backend": "openai",
+      "base_url": "http://127.0.0.1:8080/v1",
+      "model": "qwen3.8-flash-next-q2_0",
+      "think": true,
+      "strata_home": "D:\\Python\\Strata",
+      "strata_run_config": "install\\strata-q2_0.json"
+    },
+    "qwen36": {
+      "label": "Ollama qwen3.6:35b-a3b（考える過程あり）",
+      "backend": "ollama",
+      "model": "qwen3.6:35b-a3b",
+      "think": true
+    },
+    "qwen36-fast": {
+      "label": "Ollama qwen3.6:35b-a3b（考える過程なし・速い）",
+      "backend": "ollama",
+      "model": "qwen3.6:35b-a3b",
+      "think": false
+    }
+  },
+  "embed_model": "qwen3-embedding:8b-q8_0",
+  "tokenizer": "sudachi_c",
+  "search_method": "vector_bm25",
+  "top_k": 8,
+  "bm25_extra": 2,
+  "cover_premise": false,
+  "display_chars_per_sec": 40
+}

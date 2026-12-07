@@ -1,0 +1,14 @@
+# 秘密情報
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 白書のPDFと、PDFから作るデータ（白書には第三者が権利を持つ写真や図表が含まれるため、再配布しない）
+document.pdf
+data/
+
+# 画面の質問と回答の履歴
+history/

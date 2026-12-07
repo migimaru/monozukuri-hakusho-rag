@@ -1,0 +1,18 @@
+# Streamlit の設定（start.bat は、このファイルがあるフォルダで画面を起動する）
+
+[server]
+# ソースファイルの変更を見張らない。見張ると、右上に「File change. Rerun / Always rerun」が出るため。
+# app/app.py を書き換えたときは、画面を起動し直す。
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+# 基調の色は紺。
+# 最初に開いたときの明るい・暗い表示は、PCの設定に合わせる（base は指定しない）。
+# 質問・回答の左のアイコンの色は app/app.py の CSS で合わせている。
+[theme.light]
+primaryColor = "#1F4E79"
+
+[theme.dark]
+primaryColor = "#7FB2E5"
